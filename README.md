@@ -28,7 +28,7 @@
 
 ---
 
-## 👨‍💻 About Me | मेरे बारे में
+## 👨‍💻 About Me 
 
 I am a Data Analyst and IT professional with **7+ years of experience in IT and the Power Utility domain**.
 
@@ -262,7 +262,7 @@ My professional experience includes:
 
 ---
 
-## 🤝 Let's Connect | मुझसे जुड़ें
+## 🤝 Let's Connect 
 
 <div align="center">
 
